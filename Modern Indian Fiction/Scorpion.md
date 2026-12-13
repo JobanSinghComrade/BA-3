@@ -9,3 +9,5 @@ On the ride, the boy shouts to a driver about collecting his pawned turban and s
 Hardam asks if Kataria has relatives in Kot Fateh, perhaps Gulu chamiyar. Kataria denies it and is immediately overwhelmed by guilt, shame and the weight of all the lies he has told to escape his caste. At lunchtime he plans to decide how to treat the boy, perhaps with kindness, perhaps with the contempt the landlords once showed. Then Hardam claims a scorpion has stung his thumb and asks for thirty rupees for a doctor. There is no sting mark, and Kataria sees he is shamming. The boy's look says he knows exactly who Kataria is. Kataria feels as if a scorpion has stung him in the heart.
 
 The story is about how caste identity, reinvented and denied, still stings. Kataria's upward mobility never frees him from the wound. The "scorpion" of the title is the boy's knowing, quiet exposure of him, not a literal sting.
+
+---

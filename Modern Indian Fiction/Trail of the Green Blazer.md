@@ -21,3 +21,5 @@ The same thing happens in court. Everybody laughs, and the story becomes a joke 
 When Raju comes out, he makes a new decision. If he steals again, he will make sure he never has to put anything back. He believes God made his fingers only to take things, not to return them.
 
 The story is funny, but it also shows that Raju has a kind heart, even though he is a thief.
+
+---

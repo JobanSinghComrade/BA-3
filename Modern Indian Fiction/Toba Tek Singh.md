@@ -19,3 +19,6 @@ The story ends with Manto's haunting final image: behind one line of barbed wire
 ### **Themes Explored**
 
 The major themes of _Toba Tek Singh_ include **the absurdity and tragedy of Partition, displacement and loss of homeland, fractured identity and belonging, religious communalism, the arbitrariness of political borders, the human cost of nationalism, madness versus sanity, alienation and homelessness, loss and trauma, uncertainty over national identity, and the futility of bureaucratic and political authority**. Through the asylum and its inmates, Manto ironically suggests that the supposedly “sane” political world outside may be more irrational than the world of the mentally ill.
+
+---
+
